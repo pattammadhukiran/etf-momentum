@@ -1,0 +1,55 @@
+NSE ETF MONTHLY TOP-3 ROTATION BACKTEST  v1.0.0
+Period: 2019-01-01 to 2026-12-24 (8.0 years, 95 months)
+
+RULES
+  At each month-end close rank the point-in-time universe by slope x R^2 (90 sessions).
+  Hold the top 3 that are above their 200 DMA, equal weight; empty slots sit in cash (Nifty 1D Rate Index; 7.0%/yr before Jun 2016).
+  Trades are filled at the NEXT session's close (no same-day look-ahead).
+  Universe at each date: ETFs that existed then, with 120-session median traded value >= Rs 1.0 cr, one per underlying.
+  Costs: 0.15% per side on traded value (brokerage, exchange fees, stamp duty, spread and impact). No taxes.
+  Benchmark: NIFTYBEES buy and hold (split adjusted).
+
+RESULTS                 Strategy    Nifty BeES   Nifty 50 (price)
+  CAGR %                   15.7         12.3         11.1
+  Max drawdown %          -29.0        -36.3        -38.4
+  Volatility %             19.2         15.4         17.2
+  CAGR / |MaxDD|           0.54         0.34         0.29
+  Total return %          221.0        153.0        132.0
+
+  Months beating the benchmark: 47.4%
+  One-way turnover: 4.24x a year
+  Months with at least one slot in cash: 12 of 95
+  Universe size (distinct underlyings): average 19.3, smallest 6
+
+YEAR BY YEAR (%)
+  Year   Strategy   Benchmark
+  2019       -6.1        13.3
+  2020       38.7        15.4
+  2021       21.7        26.0
+  2022       17.7         5.5
+  2023       37.1        21.0
+  2024       29.2        10.4
+  2025       -0.4        11.7
+  2026       -2.5        -2.3
+
+SENSITIVITY (lookback sessions x number held)
+  Lookback  TopN   CAGR%   MaxDD%   Hit%   Turnover x
+        63     2    20.7    -30.7   48.4        5.75
+        63     3    18.0    -28.2   48.4        5.38
+        63     5    14.5    -23.3   45.3        3.86
+        90     2    16.8    -35.7   48.4        4.85
+        90     3    15.7    -29.0   47.4        4.24
+        90     5    14.8    -25.9   49.5        3.27
+       126     2    22.1    -35.7   53.7        3.85
+       126     3    17.6    -28.0   46.3        3.44
+       126     5    18.4    -22.8   51.6        2.66
+        90     3     9.9    -34.9   47.2        3.41   <- loose liquidity (Rs 0.25 cr, 5 underlyings) from 2015-02-02; benchmark 10.4% CAGR, -36.3% max DD
+
+HONEST LIMITS
+  - Survivorship: the universe is built from every ETF in bhavcopy at each date, including ones later delisted, so it is survivorship-free. Category and underlying are assigned from each ETF's own last 250 sessions (for delisted ETFs, the year before they stopped trading). That uses later information for the label only, never for returns.
+  - Short menu early on: before about 2018 India had few liquid ETFs (Nifty, Bank, Gold, Junior, a few sector funds), so early years are a rotation among a handful of choices. Many sector and factor ETFs launched in 2020-2024.
+  - Prices are ETF closes, which include premium/discount to NAV. International ETFs in particular traded at large premiums in 2022-2024 when new subscriptions were capped.
+  - Equal weight, not ATR risk parity: bhavcopy history here has closes only, so true ATR is not available. Can be added once the daily job has collected high/low.
+  - Taxes ignored. Short-term capital gains on monthly rotation would reduce net returns materially.
+  - One test of one rule set on 8 years (the menu only reaches 6 liquid underlyings in late 2018). The looser-liquidity run from 2015 in the sensitivity table is the longer-sample check. Small rule changes move results by several points of CAGR.
+  - Correlated picks: Nifty Bank and Nifty Private Bank count as different underlyings, so two bank ETFs can be held together.

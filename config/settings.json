@@ -1,0 +1,37 @@
+{
+  "version": "1.0.0",
+  "screen": {
+    "liquidity_window_sessions": 120,
+    "tracking_window_sessions": 250,
+    "pass_min_median_turnover_cr": 5.0,
+    "watch_min_median_turnover_cr": 1.0,
+    "min_days_traded_pct": 98.0,
+    "max_tracking_error_pct": 3.0,
+    "min_history_sessions": 250,
+    "index_match_min_corr": 0.9,
+    "max_close_noise_bp": 60
+  },
+  "ranking": {
+    "lookback_sessions": 90,
+    "dma_sessions": 200,
+    "rankable_categories": [
+      "Broad market",
+      "Sector / thematic",
+      "Factor / smart beta",
+      "Gold / silver",
+      "International"
+    ],
+    "one_etf_per_underlying": true
+  },
+  "backtest": {
+    "top_n": 3,
+    "rebalance": "monthly",
+    "start": "2014-01-01",
+    "benchmark": "NIFTYBEES",
+    "cost_per_side_pct": 0.15,
+    "cash_rate_before_index_pct": 7.0,
+    "backtest_min_median_turnover_cr": 1.0,
+    "min_distinct_underlyings": 6,
+    "weighting": "equal"
+  }
+}

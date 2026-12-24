@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NSE ETF Momentum</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>NSE ETF Momentum</h1>
+  <p id="asof" class="muted">Loading…</p>
+  <nav>
+    <button data-tab="ranking" class="on">Ranking</button>
+    <button data-tab="screen">ETF screen</button>
+    <button data-tab="backtest">Backtest</button>
+    <button data-tab="about">Method</button>
+  </nav>
+</header>
+<main>
+  <section id="ranking" class="tab on">
+    <div id="picks" class="cards"></div>
+    <p class="muted" id="rk-note"></p>
+    <div class="scroll"><table id="rk-table"></table></div>
+  </section>
+  <section id="screen" class="tab">
+    <div class="filters">
+      <label>Category <select id="f-cat"><option value="">All</option></select></label>
+      <label>Tier <select id="f-tier"><option value="">Pass + Watch</option><option>Pass</option><option>Watch</option><option>Fail</option><option value="all">All</option></select></label>
+      <label>Search <input id="f-q" placeholder="symbol or index"></label>
+    </div>
+    <p class="muted" id="sc-note"></p>
+    <div class="scroll"><table id="sc-table"></table></div>
+  </section>
+  <section id="backtest" class="tab">
+    <div id="bt-stats" class="cards"></div>
+    <div id="bt-chart"></div>
+    <div class="cols">
+      <div><h3>Year by year</h3><table id="bt-years"></table></div>
+      <div><h3>Sensitivity</h3><table id="bt-sens"></table></div>
+    </div>
+    <h3>Recent rebalances</h3>
+    <div class="scroll"><table id="bt-reb"></table></div>
+    <h3>Honest limits</h3><ul id="bt-cav"></ul>
+  </section>
+  <section id="about" class="tab">
+    <div id="about-body"></div>
+  </section>
+</main>
+<footer class="muted">Research tool built on NSE bhavcopy data. Not investment advice. Updated each trading evening by GitHub Actions.</footer>
+<script src="app.js"></script>
+</body>
+</html>

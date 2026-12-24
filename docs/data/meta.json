@@ -1,0 +1,382 @@
+{
+ "version": "1.0.0",
+ "built_at_utc": "2026-12-24 20:35",
+ "data_from": "2012-01-02",
+ "data_to": "2026-12-24",
+ "splits_adjusted": [
+  {
+   "symbol": "ABSLBANETF",
+   "date": "2021-11-25",
+   "factor": 0.1
+  },
+  {
+   "symbol": "ABSLNN50ET",
+   "date": "2021-11-25",
+   "factor": 0.1
+  },
+  {
+   "symbol": "ALPL30IETF",
+   "date": "2024-05-10",
+   "factor": 0.1
+  },
+  {
+   "symbol": "AUTOIETF",
+   "date": "2024-03-01",
+   "factor": 0.1
+  },
+  {
+   "symbol": "BANKBEES",
+   "date": "2019-12-19",
+   "factor": 0.1
+  },
+  {
+   "symbol": "BANKBETA",
+   "date": "2021-02-17",
+   "factor": 0.1
+  },
+  {
+   "symbol": "BANKIETF",
+   "date": "2022-09-01",
+   "factor": 0.1
+  },
+  {
+   "symbol": "BANKNIFTY1",
+   "date": "2026-02-27",
+   "factor": 0.1
+  },
+  {
+   "symbol": "BSE500IETF",
+   "date": "2021-10-28",
+   "factor": 0.1
+  },
+  {
+   "symbol": "BSLGOLDETF",
+   "date": "2021-11-25",
+   "factor": 0.01
+  },
+  {
+   "symbol": "BSLNIFTY",
+   "date": "2021-11-25",
+   "factor": 0.1
+  },
+  {
+   "symbol": "BSLSENETFG",
+   "date": "2021-11-25",
+   "factor": 0.1
+  },
+  {
+   "symbol": "CONS",
+   "date": "2026-02-27",
+   "factor": 0.1
+  },
+  {
+   "symbol": "FMCGIETF",
+   "date": "2024-05-10",
+   "factor": 0.1
+  },
+  {
+   "symbol": "GOLD1",
+   "date": "2015-04-13",
+   "factor": 0.1
+  },
+  {
+   "symbol": "GOLD1",
+   "date": "2021-07-22",
+   "factor": 0.1
+  },
+  {
+   "symbol": "GOLDADD",
+   "date": "2026-08-28",
+   "factor": 0.1
+  },
+  {
+   "symbol": "GOLDBEES",
+   "date": "2019-12-19",
+   "factor": 0.01
+  },
+  {
+   "symbol": "GOLDBETA",
+   "date": "2021-03-25",
+   "factor": 0.01
+  },
+  {
+   "symbol": "GOLDIETF",
+   "date": "2016-06-09",
+   "factor": 0.1
+  },
+  {
+   "symbol": "GOLDIETF",
+   "date": "2018-11-15",
+   "factor": 0.1
+  },
+  {
+   "symbol": "GROWWGOLD",
+   "date": "2026-02-06",
+   "factor": 0.1
+  },
+  {
+   "symbol": "GROWWSLVR",
+   "date": "2026-02-06",
+   "factor": 0.1
+  },
+  {
+   "symbol": "HDFCGOLD",
+   "date": "2021-02-17",
+   "factor": 0.01
+  },
+  {
+   "symbol": "HDFCLOWVOL",
+   "date": "2023-10-20",
+   "factor": 0.1
+  },
+  {
+   "symbol": "HDFCMID150",
+   "date": "2023-10-20",
+   "factor": 0.1
+  },
+  {
+   "symbol": "HDFCMOMENT",
+   "date": "2023-10-20",
+   "factor": 0.1
+  },
+  {
+   "symbol": "HDFCNEXT50",
+   "date": "2023-10-20",
+   "factor": 0.1
+  },
+  {
+   "symbol": "HDFCNIF100",
+   "date": "2023-10-20",
+   "factor": 0.1
+  },
+  {
+   "symbol": "HDFCNIFBAN",
+   "date": "2024-02-02",
+   "factor": 0.1
+  },
+  {
+   "symbol": "HDFCNIFIT",
+   "date": "2024-02-02",
+   "factor": 0.1
+  },
+  {
+   "symbol": "HDFCNIFTY",
+   "date": "2021-02-17",
+   "factor": 0.1
+  },
+  {
+   "symbol": "HDFCPVTBAN",
+   "date": "2024-02-02",
+   "factor": 0.1
+  },
+  {
+   "symbol": "HDFCSENSEX",
+   "date": "2021-02-17",
+   "factor": 0.1
+  },
+  {
+   "symbol": "HDFCSENSEX",
+   "date": "2024-02-02",
+   "factor": 0.1
+  },
+  {
+   "symbol": "HEALTHADD",
+   "date": "2026-07-03",
+   "factor": 0.1
+  },
+  {
+   "symbol": "ITIETF",
+   "date": "2022-09-01",
+   "factor": 0.1
+  },
+  {
+   "symbol": "IVZINGOLD",
+   "date": "2026-04-30",
+   "factor": 0.01
+  },
+  {
+   "symbol": "IVZINNIFTY",
+   "date": "2026-07-31",
+   "factor": 0.1
+  },
+  {
+   "symbol": "LICMFGOLD",
+   "date": "2026-03-06",
+   "factor": 0.01
+  },
+  {
+   "symbol": "LOWVOLIETF",
+   "date": "2024-03-01",
+   "factor": 0.1
+  },
+  {
+   "symbol": "MIDCAP",
+   "date": "2026-02-27",
+   "factor": 0.1
+  },
+  {
+   "symbol": "MIDCAPIETF",
+   "date": "2024-05-10",
+   "factor": 0.1
+  },
+  {
+   "symbol": "MIDQ50ADD",
+   "date": "2026-07-03",
+   "factor": 0.1
+  },
+  {
+   "symbol": "MIDSELIETF",
+   "date": "2024-05-10",
+   "factor": 0.1
+  },
+  {
+   "symbol": "MOLOWVOL",
+   "date": "2022-08-11",
+   "factor": 0.2
+  },
+  {
+   "symbol": "MOM30IETF",
+   "date": "2022-08-12",
+   "factor": 0.1
+  },
+  {
+   "symbol": "MOMOMENTUM",
+   "date": "2022-08-11",
+   "factor": 0.2
+  },
+  {
+   "symbol": "MON100",
+   "date": "2021-06-17",
+   "factor": 0.1
+  },
+  {
+   "symbol": "NEXT50BETA",
+   "date": "2021-03-25",
+   "factor": 0.1
+  },
+  {
+   "symbol": "NEXT50IETF",
+   "date": "2018-11-16",
+   "factor": 0.1
+  },
+  {
+   "symbol": "NIF100IETF",
+   "date": "2024-05-10",
+   "factor": 0.1
+  },
+  {
+   "symbol": "NIFTY1",
+   "date": "2017-07-27",
+   "factor": 0.1
+  },
+  {
+   "symbol": "NIFTYBEES",
+   "date": "2019-12-19",
+   "factor": 0.1
+  },
+  {
+   "symbol": "NIFTYBETA",
+   "date": "2023-09-25",
+   "factor": 0.1
+  },
+  {
+   "symbol": "NV20",
+   "date": "2026-02-27",
+   "factor": 0.1
+  },
+  {
+   "symbol": "NV20BEES",
+   "date": "2019-12-19",
+   "factor": 0.1
+  },
+  {
+   "symbol": "NV20IETF",
+   "date": "2024-03-01",
+   "factor": 0.1
+  },
+  {
+   "symbol": "PSUBANK",
+   "date": "2026-07-10",
+   "factor": 0.1
+  },
+  {
+   "symbol": "PSUBNKBEES",
+   "date": "2019-12-19",
+   "factor": 0.1
+  },
+  {
+   "symbol": "PVTBANIETF",
+   "date": "2024-03-01",
+   "factor": 0.1
+  },
+  {
+   "symbol": "QGOLDHALF",
+   "date": "2021-12-16",
+   "factor": 0.02
+  },
+  {
+   "symbol": "QNIFTY",
+   "date": "2026-02-13",
+   "factor": 0.1
+  },
+  {
+   "symbol": "QUAL30IETF",
+   "date": "2024-05-10",
+   "factor": 0.1
+  },
+  {
+   "symbol": "SBIGOLD",
+   "date": "2022-01-06",
+   "factor": 0.01
+  },
+  {
+   "symbol": "SILVER1",
+   "date": "2026-02-27",
+   "factor": 0.1
+  },
+  {
+   "symbol": "SILVERADD",
+   "date": "2026-08-28",
+   "factor": 0.1
+  }
+ ],
+ "settings": {
+  "version": "1.0.0",
+  "screen": {
+   "liquidity_window_sessions": 120,
+   "tracking_window_sessions": 250,
+   "pass_min_median_turnover_cr": 5.0,
+   "watch_min_median_turnover_cr": 1.0,
+   "min_days_traded_pct": 98.0,
+   "max_tracking_error_pct": 3.0,
+   "min_history_sessions": 250,
+   "index_match_min_corr": 0.9,
+   "max_close_noise_bp": 60
+  },
+  "ranking": {
+   "lookback_sessions": 90,
+   "dma_sessions": 200,
+   "rankable_categories": [
+    "Broad market",
+    "Sector / thematic",
+    "Factor / smart beta",
+    "Gold / silver",
+    "International"
+   ],
+   "one_etf_per_underlying": true
+  },
+  "backtest": {
+   "top_n": 3,
+   "rebalance": "monthly",
+   "start": "2014-01-01",
+   "benchmark": "NIFTYBEES",
+   "cost_per_side_pct": 0.15,
+   "cash_rate_before_index_pct": 7.0,
+   "backtest_min_median_turnover_cr": 1.0,
+   "min_distinct_underlyings": 6,
+   "weighting": "equal"
+  }
+ },
+ "classified_all": 386,
+ "backtest_start": "2019-01-01"
+}

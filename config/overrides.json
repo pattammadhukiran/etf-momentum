@@ -1,0 +1,47 @@
+{
+  "_note": "Manual fixes to the automatic classification. category values: Broad market, Sector / thematic, Factor / smart beta, Gold / silver, International, Debt / liquid.",
+  "category": {
+    "MON100": {
+      "category": "International",
+      "underlying": "Nasdaq 100 (US)",
+      "te": "na"
+    },
+    "MONQ50": {
+      "category": "International",
+      "underlying": "Nasdaq Q-50 (US)",
+      "te": "na"
+    },
+    "MAFANG": {
+      "category": "International",
+      "underlying": "NYSE FANG+ (US)",
+      "te": "na"
+    },
+    "MASPTOP50": {
+      "category": "International",
+      "underlying": "S&P 500 Top 50 (US)",
+      "te": "na"
+    },
+    "HNGSNGBEES": {
+      "category": "International",
+      "underlying": "Hang Seng (Hong Kong)",
+      "te": "na"
+    },
+    "MAHKTECH": {
+      "category": "International",
+      "underlying": "Hang Seng Tech (Hong Kong)",
+      "te": "na"
+    },
+    "ICICIB22": {
+      "category": "Sector / thematic",
+      "underlying": "BSE Bharat 22 (PSU basket)",
+      "te": "na"
+    }
+  },
+  "manual_split_factors": [
+    {
+      "symbol": "M50",
+      "date": "2014-10-16",
+      "factor": 0.7
+    }
+  ]
+}
