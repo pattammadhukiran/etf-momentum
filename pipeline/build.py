@@ -356,6 +356,8 @@ def backtest(eq, ix, cal, cats):
     dates = pd.Index(cal)
     me = dates.to_series().groupby(pd.Index([d[:7] for d in cal])).last().values  # month-end trading days
     me = [d for d in me if d >= bt["start"]]
+    if me and me[-1] == cal[-1]:
+        me = me[:-1]  # the current month is not over yet: its last day so far is not a month-end
     wts = {}  # rebalance -> weights, applied from the next session's close
     log = []
     for d in me:

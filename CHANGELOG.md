@@ -1,5 +1,11 @@
 # Changelog
 
+## v1.0.1 (25 Dec 2026)
+
+- **C11** Root page now forwards to the website in `docs/`, so the site works whether Pages serves the repo root or the `docs/` folder.
+- **C12** Backtest no longer treats the last day of an unfinished month as a month-end rebalance (it showed a 24 Dec rebalance).
+- **C13** Ranking tab notes that the backtest universe is wider (≥ ₹1 cr) than the Pass-tier ranking (≥ ₹5 cr), so their picks can differ.
+
 ## v1.0.0 (24 Dec 2026)
 
 First version.

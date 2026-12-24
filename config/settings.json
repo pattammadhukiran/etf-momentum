@@ -1,5 +1,5 @@
 {
-  "version": "1.0.0",
+  "version": "1.0.1",
   "screen": {
     "liquidity_window_sessions": 120,
     "tracking_window_sessions": 250,

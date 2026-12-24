@@ -37,7 +37,8 @@ async function main() {
   $("#picks").innerHTML = top.length ? top.map((r, i) => card(`#${i + 1} pick · ${esc(r.category)}`, esc(r.symbol), `${esc(r.underlying)} · score ${num(r.score)}`)).join("")
     : card("Picks", "Cash", "No ETF passes the 200 DMA filter");
   $("#rk-note").textContent = `Score = annualised exponential regression slope × R² over ${S.ranking.lookback_sessions} sessions. ` +
-    `Eligible = close above ${S.ranking.dma_sessions}-day average and score above 0. One ETF per underlying (the most liquid passing one). Debt and liquid ETFs excluded.`;
+    `Eligible = close above ${S.ranking.dma_sessions}-day average and score above 0. One ETF per underlying (the most liquid passing one). Debt and liquid ETFs excluded. ` +
+    `The backtest uses a wider universe (median traded value ≥ ₹${S.backtest.backtest_min_median_turnover_cr} cr) so it has enough choices in early years; its monthly picks can include Watch-tier ETFs that are not ranked here.`;
   table($("#rk-table"), [
     ["rank", "#", null], ["symbol", "Symbol", (v) => `<b>${esc(v)}</b>`, "l"], ["underlying", "Underlying", null, "l"], ["category", "Category", null, "l"],
     ["score", "Score", (v) => num(v)], ["ann_slope_pct", "Slope %/yr", (v) => sgn(v)], ["r2", "R²", (v) => num(v, 2)],
