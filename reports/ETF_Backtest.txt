@@ -1,4 +1,4 @@
-NSE ETF MONTHLY TOP-3 ROTATION BACKTEST  v1.0.0
+NSE ETF MONTHLY TOP-3 ROTATION BACKTEST  v1.0.1
 Period: 2019-01-01 to 2026-12-24 (8.0 years, 95 months)
 
 RULES
@@ -19,7 +19,7 @@ RESULTS                 Strategy    Nifty BeES   Nifty 50 (price)
   Months beating the benchmark: 47.4%
   One-way turnover: 4.24x a year
   Months with at least one slot in cash: 12 of 95
-  Universe size (distinct underlyings): average 19.3, smallest 6
+  Universe size (distinct underlyings): average 19.1, smallest 6
 
 YEAR BY YEAR (%)
   Year   Strategy   Benchmark

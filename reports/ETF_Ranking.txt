@@ -1,4 +1,4 @@
-NSE ETF WEEKLY MOMENTUM RANKING  v1.0.0
+NSE ETF WEEKLY MOMENTUM RANKING  v1.0.1
 As of close: 2026-12-24
 
 Score = annualised exponential regression slope x R^2 over the last 90 sessions.
