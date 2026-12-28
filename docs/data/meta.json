@@ -1,8 +1,8 @@
 {
  "version": "1.0.1",
- "built_at_utc": "2026-12-25 21:30",
+ "built_at_utc": "2026-12-28 23:32",
  "data_from": "2012-01-02",
- "data_to": "2026-12-24",
+ "data_to": "2026-12-28",
  "splits_adjusted": [
   {
    "symbol": "ABSLBANETF",
@@ -377,6 +377,6 @@
    "weighting": "equal"
   }
  },
- "classified_all": 386,
+ "classified_all": 389,
  "backtest_start": "2019-01-01"
 }

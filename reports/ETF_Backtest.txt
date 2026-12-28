@@ -1,5 +1,5 @@
 NSE ETF MONTHLY TOP-3 ROTATION BACKTEST  v1.0.1
-Period: 2019-01-01 to 2026-12-24 (8.0 years, 95 months)
+Period: 2019-01-01 to 2026-12-28 (8.0 years, 95 months)
 
 RULES
   At each month-end close rank the point-in-time universe by slope x R^2 (90 sessions).
@@ -10,11 +10,11 @@ RULES
   Benchmark: NIFTYBEES buy and hold (split adjusted).
 
 RESULTS                 Strategy    Nifty BeES   Nifty 50 (price)
-  CAGR %                   15.7         12.3         11.1
+  CAGR %                   15.7         12.3         11.2
   Max drawdown %          -29.0        -36.3        -38.4
   Volatility %             19.2         15.4         17.2
   CAGR / |MaxDD|           0.54         0.34         0.29
-  Total return %          221.0        153.0        132.0
+  Total return %          220.0        153.0        133.0
 
   Months beating the benchmark: 47.4%
   One-way turnover: 4.24x a year
@@ -30,20 +30,20 @@ YEAR BY YEAR (%)
   2023       37.1        21.0
   2024       29.2        10.4
   2025       -0.4        11.7
-  2026       -2.5        -2.3
+  2026       -2.9        -2.2
 
 SENSITIVITY (lookback sessions x number held)
   Lookback  TopN   CAGR%   MaxDD%   Hit%   Turnover x
-        63     2    20.7    -30.7   48.4        5.75
-        63     3    18.0    -28.2   48.4        5.38
+        63     2    20.7    -30.7   48.4        5.74
+        63     3    18.0    -28.2   49.5        5.38
         63     5    14.5    -23.3   45.3        3.86
-        90     2    16.8    -35.7   48.4        4.85
+        90     2    16.8    -35.7   48.4        4.84
         90     3    15.7    -29.0   47.4        4.24
-        90     5    14.8    -25.9   49.5        3.27
-       126     2    22.1    -35.7   53.7        3.85
-       126     3    17.6    -28.0   46.3        3.44
+        90     5    14.8    -25.9   49.5        3.26
+       126     2    21.8    -35.7   53.7        3.84
+       126     3    17.5    -28.0   46.3        3.43
        126     5    18.4    -22.8   51.6        2.66
-        90     3     9.9    -34.9   47.2        3.41   <- loose liquidity (Rs 0.25 cr, 5 underlyings) from 2015-02-02; benchmark 10.4% CAGR, -36.3% max DD
+        90     3     9.8    -34.9   47.2        3.41   <- loose liquidity (Rs 0.25 cr, 5 underlyings) from 2015-02-02; benchmark 10.4% CAGR, -36.3% max DD
 
 HONEST LIMITS
   - Survivorship: the universe is built from every ETF in bhavcopy at each date, including ones later delisted, so it is survivorship-free. Category and underlying are assigned from each ETF's own last 250 sessions (for delisted ETFs, the year before they stopped trading). That uses later information for the label only, never for returns.
