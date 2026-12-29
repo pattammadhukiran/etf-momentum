@@ -1,5 +1,5 @@
 NSE ETF WEEKLY MOMENTUM RANKING  v1.0.1
-As of close: 2026-12-28
+As of close: 2026-12-29
 
 Score = annualised exponential regression slope x R^2 over the last 90 sessions.
 Filter: close above its 200-day moving average and score > 0. One ETF per underlying (the most liquid passing one).
@@ -7,26 +7,21 @@ Universe: Pass-tier ETFs in broad, sector/thematic, factor, gold/silver and inte
 
 #          Symbol                      Underlying    Score   Slope%      R2  >200DMA%   Pass      3m%   MedTV cr
 ----------------------------------------------------------------------------------------------------------------
-1    PVTBANIETF                Nifty Private Bank     45.3     68.6    0.66      13.8    yes     15.2       8.21
-2    PHARMABEES                      Nifty Pharma     42.3     63.9   0.661      22.0    yes     16.1      12.43
-3    BANKBEES                          Nifty Bank     26.2     51.7   0.506      10.9    yes     12.0       41.7
-4    PSUBNKBEES                    Nifty PSU Bank     25.1     55.4   0.453       7.3    yes     10.5      17.43
-5    ITBEES                              Nifty IT     23.1     49.5   0.466       5.8    yes     12.4      38.71
-6    NIFTYBEES                           Nifty 50     13.8     35.2   0.393       5.8    yes      8.0     183.36
-7    FMCGIETF                          Nifty FMCG      3.6     19.3   0.187      -0.4     no      3.1        6.8
-8    MAFANG                       NYSE FANG+ (US)      3.1     30.5     0.1       8.8    yes     -3.3      13.57
-9    SMALLCAP      Nifty Smallcap250 Momentum Qua     -0.0     -2.1    0.01       5.0     no     -1.4       6.57
-10   AUTOBEES                          Nifty Auto      0.0      2.8   0.003       4.0     no      2.9       5.25
-11   JUNIORBEES                     Nifty Next 50     -0.0     -0.7     0.0       1.4     no     -1.3      24.74
-12   MODEFENCE                Nifty India Defence     -0.1     -5.3   0.019       6.5     no      3.0      12.68
-13   MID150BEES                  Nifty Midcap 150     -0.3     -6.6    0.05       0.1     no     -2.7      14.82
-14   CPSEETF                           Nifty CPSE     -0.6     -6.6   0.087      -5.9     no     -2.7       6.44
-15   HDFCSML250                Nifty Smallcap 250     -1.1     -8.8   0.129       2.7     no     -3.7      23.63
-16   ALPHA                         Nifty Alpha 50     -4.4    -15.2   0.292       0.7     no     -4.3       5.46
-17   METALIETF                        Nifty Metal    -24.2    -33.6   0.722      -9.1     no    -14.2       7.77
-18   MON100                       Nasdaq 100 (US)    -28.0    -37.3    0.75      -8.1     no    -14.2      20.53
-19   GOLDBEES                                Gold    -49.6    -54.3   0.914     -14.9     no    -18.1     277.51
-20   SILVERBEES                            Silver    -75.3    -81.3   0.926     -33.5     no    -36.8     431.01
+1    BANKBEES                          Nifty Bank     27.9     53.2   0.523       9.8    yes     12.7       41.3
+2    ITBEES                              Nifty IT     23.4     49.7   0.469       5.0    yes     12.2      38.71
+3    NIFTYBEES                           Nifty 50     15.1     36.4   0.415       5.2    yes      8.8     183.36
+4    MAFANG                       NYSE FANG+ (US)      2.1     26.6   0.079       7.1    yes     -3.4      13.57
+5    JUNIORBEES                     Nifty Next 50      0.0      0.1     0.0       1.1     no     -0.2       24.7
+6    SMALLCAP      Nifty Smallcap250 Momentum Qua     -0.0     -1.9   0.008       4.6     no     -0.4       6.43
+7    AUTOBEES                          Nifty Auto      0.0      4.5   0.009       3.8     no      4.0        5.2
+8    MID150BEES             Nifty MidSmallcap 400     -0.2     -6.0   0.041       0.0     no     -1.0      14.71
+9    MIDCAPETF                   Nifty Midcap 150     -0.3     -6.1   0.042       0.2     no     -0.7       5.08
+10   CPSEETF                           Nifty CPSE     -0.5     -6.4   0.083      -6.8     no     -3.2       6.42
+11   HDFCSML250                Nifty Smallcap 250     -1.0     -8.5    0.12       2.5     no     -2.4      23.63
+12   METALIETF                        Nifty Metal    -24.7    -33.9   0.727      -9.6     no    -13.2        7.7
+13   MON100                       Nasdaq 100 (US)    -28.2    -37.5   0.752      -7.9     no    -12.7      20.53
+14   GOLDBEES                                Gold    -50.1    -54.6   0.918     -14.5     no    -16.9     274.38
+15   SILVERBEES                            Silver    -75.8    -81.5    0.93     -32.0     no    -34.2     431.01
 
-Current top 3 (would be held from the next rebalance): PVTBANIETF, PHARMABEES, BANKBEES
+Current top 3 (would be held from the next rebalance): BANKBEES, ITBEES, NIFTYBEES
 This is a research output from a rules-based screen, not advice.
