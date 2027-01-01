@@ -1,5 +1,5 @@
 NSE ETF UNIVERSE AND LIQUIDITY SCREEN  v1.0.1
-Data to: 2026-12-31  (NSE bhavcopy)
+Data to: 2027-01-01  (NSE bhavcopy)
 
 CUT-OFFS
   Pass : median daily traded value >= Rs 5 cr over the last 120 sessions,
@@ -10,142 +10,143 @@ CUT-OFFS
   It mixes true tracking error with the ETF's premium/discount noise to iNAV, which is what a trader actually pays.
   Representative (*) = most liquid passing ETF for each underlying; only these go into the momentum ranking.
 
-COUNTS  ETFs trading now: 373  Pass: 44  Watch: 68  Fail: 261  Distinct underlyings passing: 21
+COUNTS  ETFs trading now: 373  Pass: 50  Watch: 63  Fail: 260  Distinct underlyings passing: 21
 
 == BROAD MARKET ==
 Symbol                                Underlying   Tier   MedTV cr   Days%     TE%   TD 1y%       Since
 -------------------------------------------------------------------------------------------------------
-NIFTYBEES*    Nifty 50                             Pass      182.3   100.0    1.44     0.74  2012-01-02
-JUNIORBEES*   Nifty Next 50                        Pass       24.7   100.0    1.55      0.7  2012-01-02
-HDFCSML250*   Nifty Smallcap 250                   Pass      23.19   100.0    1.56     0.08  2023-02-21
-SBINIFTY50    Nifty 50                             Pass      21.63   100.0    1.62     0.83  2015-07-27
-NIFTYIETF     Nifty 50                             Pass      16.32   100.0    1.46     0.78  2013-04-05
-MID150BEES*   Nifty Midcap 150                     Pass      14.71   100.0    1.89     0.23  2019-02-04
-NIFTYETF      Nifty 50                             Pass       6.25   100.0    1.37      0.7  2018-11-28
-MIDCAPETF     Nifty Midcap 150                     Pass       5.08   100.0    1.26     0.38  2022-03-15
-NEXT50IETF    Nifty Next 50                        Pass       5.04   100.0    1.61     0.69  2018-08-31
-HDFCNIFTY     Nifty 50                            Watch       4.45   100.0    1.64     0.75  2015-12-16
-HDFCBSE500    BSE 500                             Watch       2.69   100.0                   2023-02-21
-NIFTY1        Nifty 50                            Watch       2.63   100.0    1.57     0.53  2012-01-02
-BSLNIFTY      Nifty 50                            Watch       2.28   100.0    1.55     0.91  2012-01-02
-NEXT50        Nifty Next 50                       Watch       2.17   100.0    1.41     0.81  2020-01-31
-MOMID100      Nifty Midcap 150                    Watch       1.98   100.0    2.05     0.19  2012-01-02
-SBINEXT50     Nifty Next 50                       Watch       1.97   100.0    4.28     1.28  2015-03-27
-MIDCAPIETF    Nifty Midcap 150                    Watch       1.86   100.0    2.62     0.16  2020-01-28
-MOSMALL250    Nifty Smallcap 250                  Watch       1.64   100.0    2.04    -0.57  2024-03-21
-SML100CASE    NIFTY Smallcap 100                  Watch       1.54   100.0    2.81     0.62  2025-09-12
-MID150CASE    Nifty Midcap 150                    Watch       1.28   100.0    1.16     0.79  2024-06-19
-MONIFTY500    Nifty 500                           Watch       1.22   100.0    2.42     0.15  2023-10-06
-NIFTYBETA     Nifty 50                            Watch       1.12   100.0    1.92      0.7  2015-09-03
+NIFTYBEES*    Nifty 50                             Pass      182.3   100.0    1.42      1.2  2012-01-02
+JUNIORBEES*   Nifty Next 50                        Pass      24.61   100.0    1.37     0.91  2012-01-02
+HDFCSML250*   Nifty Smallcap 250                   Pass      23.19   100.0    1.51     0.32  2023-02-21
+SBINIFTY50    Nifty 50                             Pass      21.81   100.0    1.47     1.18  2015-07-27
+NIFTYIETF     Nifty 50                             Pass      16.48   100.0    1.34     1.16  2013-04-05
+MID150BEES*   Nifty Midcap 150                     Pass      14.71   100.0    1.23     0.91  2019-02-04
+NIFTYETF      Nifty 50                             Pass       5.99   100.0    1.42     1.08  2018-11-28
+MIDCAPETF     Nifty Midcap 150                     Pass       5.08   100.0    1.07     0.64  2022-03-15
+NEXT50IETF    Nifty Next 50                       Watch       4.99   100.0    3.09     0.99  2018-08-31
+HDFCNIFTY     Nifty 50                            Watch       4.45   100.0    1.52     1.01  2015-12-16
+HDFCBSE500    BSE 500                             Watch       2.81   100.0                   2023-02-21
+NIFTY1        Nifty 50                            Watch       2.59   100.0    1.61     1.04  2012-01-02
+BSLNIFTY      Nifty 50                            Watch       2.28   100.0    1.77     1.18  2012-01-02
+NEXT50        Nifty Next 50                       Watch       2.16   100.0    1.24     0.81  2020-01-31
+SBINEXT50     Nifty Next 50                       Watch       1.96   100.0    2.11     0.89  2015-03-27
+MOMID100      NIFTY Midcap 100                    Watch       1.95   100.0    3.26     2.92  2012-01-02
+MIDCAPIETF    Nifty Midcap 150                    Watch       1.86   100.0    1.98     0.67  2020-01-28
+MOSMALL250    Nifty Smallcap 250                  Watch       1.62   100.0    2.24     0.25  2024-03-21
+SML100CASE    NIFTY Smallcap 100                  Watch       1.51   100.0    1.84     0.81  2025-09-12
+MID150CASE    Nifty Midcap 150                    Watch       1.28   100.0    1.18     1.28  2024-06-19
+MONIFTY500    Nifty 500                           Watch       1.22   100.0    2.35     0.99  2023-10-06
+NIFTYBETA     Nifty 50                            Watch       1.12   100.0    1.61     1.06  2015-09-03
 
 == SECTOR / THEMATIC ==
 Symbol                                Underlying   Tier   MedTV cr   Days%     TE%   TD 1y%       Since
 -------------------------------------------------------------------------------------------------------
-BANKBEES*     Nifty Bank                           Pass      40.88   100.0    1.54     0.41  2012-01-02
-ITBEES*       Nifty IT                             Pass      38.09   100.0    2.01     1.01  2020-07-01
-PSUBNKBEES*   Nifty PSU Bank                       Pass      16.53   100.0    1.89     0.36  2012-01-02
-PHARMABEES*   Nifty Pharma                         Pass      12.43   100.0    2.64     0.08  2021-07-07
-MODEFENCE*    Nifty India Defence                  Pass      12.33   100.0    2.33     -0.4  2024-08-27
-PVTBANIETF*   Nifty Private Bank                   Pass       7.72   100.0    2.54     0.38  2019-08-14
-METALIETF*    Nifty Metal                          Pass       7.66   100.0     2.2     0.25  2024-08-20
-FMCGIETF*     Nifty FMCG                           Pass       6.58   100.0    2.49     0.53  2021-08-10
-CPSEETF*      Nifty CPSE                           Pass        6.2   100.0    2.25     1.07  2014-04-04
-AUTOBEES*     Nifty Auto                           Pass        5.2   100.0    2.06     0.95  2022-01-25
-MOCAPITAL     Nifty Capital Markets               Watch       4.87   100.0    2.03     0.17  2025-03-13
-MOREALTY      Nifty Realty                        Watch       4.72   100.0    3.06    -0.41  2024-03-21
-ICICIB22      BSE Bharat 22 (PSU basket)          Watch       3.35   100.0                   2017-11-28
-SBIBANKNIF    Nifty Bank                          Watch       3.24   100.0    1.59     0.21  2015-03-25
-BANKNIFTY1    Nifty Bank                          Watch       2.57   100.0     2.3     0.56  2014-12-11
-ITIETF        Nifty IT                            Watch       2.45   100.0    3.15     1.37  2020-08-20
-METAL         Nifty Metal                         Watch       2.45   100.0    1.42     0.53  2024-10-09
-BANKIETF      Nifty Bank                          Watch       2.38   100.0    1.68     0.36  2019-07-15
-PSUBANK       Nifty PSU Bank                      Watch       2.08   100.0    2.27     0.01  2012-01-02
-GROWWDEFNC    Nifty India Defence                 Watch       2.06   100.0    3.01     -0.5  2024-10-11
-HEALTHIETF    Nifty Healthcare Index              Watch       1.99   100.0    1.75     -0.3  2021-05-25
-GROWWPOWER    Nifty Energy                        Watch       1.92   100.0    7.76     3.81  2025-08-07
-GROWWRAIL     Nifty India Railways PSU            Watch       1.72   100.0    2.36     0.57  2025-02-07
-AUTOIETF      Nifty Auto                          Watch       1.67   100.0    2.44     0.86  2022-01-18
-IT            Nifty IT                            Watch       1.41   100.0    3.01     1.68  2021-03-05
-ITETF         Nifty IT                            Watch       1.34   100.0    1.64     1.05  2023-10-27
-OILIETF       Nifty Oil & Gas                     Watch       1.29   100.0    3.03    -0.04  2024-07-24
-BANKETF       Nifty Bank                          Watch       1.22   100.0    1.09     0.39  2023-07-26
-PSUBNKIETF    Nifty PSU Bank                      Watch       1.05   100.0    2.08      0.2  2023-03-21
+BANKBEES*     Nifty Bank                           Pass      40.52   100.0    1.54     0.65  2012-01-02
+ITBEES*       Nifty IT                             Pass      37.56   100.0    1.93     1.43  2020-07-01
+PSUBNKBEES*   Nifty PSU Bank                       Pass      16.53   100.0    1.59     0.58  2012-01-02
+PHARMABEES*   Nifty Pharma                         Pass       12.5   100.0    1.58     0.85  2021-07-07
+MODEFENCE*    Nifty India Defence                  Pass      12.33   100.0    1.57     0.13  2024-08-27
+METALIETF*    Nifty Metal                          Pass       7.66   100.0    1.99     0.78  2024-08-20
+PVTBANIETF*   Nifty Private Bank                   Pass       7.59   100.0    2.18     0.61  2019-08-14
+FMCGIETF*     Nifty FMCG                           Pass       6.58   100.0     2.2     0.73  2021-08-10
+CPSEETF*      Nifty CPSE                           Pass       6.14   100.0    2.17     1.69  2014-04-04
+AUTOBEES*     Nifty Auto                           Pass        5.2   100.0    2.28     1.27  2022-01-25
+MOCAPITAL     Nifty Capital Markets               Watch        4.9   100.0    2.27     0.45  2025-03-13
+MOREALTY      Nifty Realty                        Watch        4.6   100.0    2.51     0.04  2024-03-21
+ICICIB22      BSE Bharat 22 (PSU basket)          Watch       3.33   100.0                   2017-11-28
+SBIBANKNIF    Nifty Bank                          Watch       3.24   100.0    1.67     0.61  2015-03-25
+BANKNIFTY1    Nifty Bank                          Watch        2.5   100.0    3.86     0.72  2014-12-11
+ITIETF        Nifty IT                            Watch       2.45   100.0    1.92     1.58  2020-08-20
+METAL         Nifty Metal                         Watch       2.45   100.0    1.59     0.86  2024-10-09
+BANKIETF      Nifty Bank                          Watch       2.36   100.0    1.78      0.7  2019-07-15
+PSUBANK       Nifty PSU Bank                      Watch       2.08   100.0    1.93      0.2  2012-01-02
+GROWWDEFNC    Nifty India Defence                 Watch       2.04   100.0    2.07     0.09  2024-10-11
+HEALTHIETF    Nifty Healthcare Index              Watch       1.99   100.0    1.69      0.6  2021-05-25
+GROWWPOWER    Nifty Energy                        Watch       1.91   100.0    7.99      4.4  2025-08-07
+GROWWRAIL     Nifty India Railways PSU            Watch       1.72   100.0     3.3     0.91  2025-02-07
+AUTOIETF      Nifty Auto                          Watch       1.67   100.0    2.28     1.47  2022-01-18
+DEFENCE       Nifty India Defence                 Watch       1.54   100.0    4.73    -1.03  2026-02-19
+IT            Nifty IT                            Watch       1.41   100.0    2.01     1.81  2021-03-05
+ITETF         Nifty IT                            Watch       1.32   100.0    1.46     1.52  2023-10-27
+OILIETF       Nifty Oil & Gas                     Watch       1.29   100.0    1.83     0.38  2024-07-24
+BANKETF       Nifty Bank                          Watch       1.22   100.0    1.28     0.76  2023-07-26
+PSUBNKIETF    Nifty PSU Bank                      Watch       1.05   100.0    2.13     0.33  2023-03-21
 
 == FACTOR / SMART BETA ==
 Symbol                                Underlying   Tier   MedTV cr   Days%     TE%   TD 1y%       Since
 -------------------------------------------------------------------------------------------------------
-SMALLCAP*     Nifty Smallcap250 Momentum Quality   Pass        6.3   100.0    1.08    -0.32  2024-02-29
-ALPHA*        Nifty Alpha 50                       Pass       5.42   100.0    2.11    -1.47  2021-12-29
-LOWVOLIETF    Nifty100 Low Volatility 30          Watch       3.57   100.0     2.3     0.28  2017-07-11
-MOMENTUM50    Nifty500 Momentum 50                Watch       2.14   100.0    2.07     -0.5  2024-09-30
-MOM30IETF     Nifty200 Momentum 30                Watch       1.85   100.0    2.01    -0.53  2022-08-10
-TOP10ADD      Nifty Top 10 Equal Weight           Watch       1.56   100.0    4.26     0.58  2024-09-11
-MIDSMALL      Nifty MidSmallcap400 Momentum Qual  Watch       1.27   100.0    1.28    -0.11  2024-05-28
+SMALLCAP*     Nifty Smallcap250 Momentum Quality   Pass       6.28   100.0    0.97    -0.08  2024-02-29
+ALPHA*        Nifty Alpha 50                       Pass       5.46   100.0    2.55    -0.53  2021-12-29
+LOWVOLIETF    Nifty100 Low Volatility 30          Watch       3.64   100.0    1.94     0.61  2017-07-11
+MOMENTUM50    Nifty500 Momentum 50                Watch       2.14   100.0    3.08    -0.56  2024-09-30
+MOM30IETF     Nifty200 Momentum 30                Watch       1.85   100.0    2.17      0.1  2022-08-10
+TOP10ADD      Nifty Top 10 Equal Weight           Watch       1.56   100.0    2.15     0.39  2024-09-11
+MIDSMALL      Nifty MidSmallcap400 Momentum Qual  Watch       1.27   100.0    1.19     0.04  2024-05-28
 
 == GOLD / SILVER ==
 Symbol                                Underlying   Tier   MedTV cr   Days%     TE%   TD 1y%       Since
 -------------------------------------------------------------------------------------------------------
-SILVERBEES*   Silver                               Pass     419.67   100.0                   2022-02-07
+SILVERBEES*   Silver                               Pass     414.62   100.0                   2022-02-07
 GOLDBEES*     Gold                                 Pass     280.07   100.0                   2012-01-02
-SBIGOLD       Gold                                 Pass      48.78   100.0    1.28           2012-01-02
+GOLDIETF      Gold                                 Pass      69.67   100.0    1.79           2012-01-02
+SILVERIETF    Silver                               Pass      65.57   100.0    2.74           2022-01-31
+SBIGOLD       Gold                                 Pass      48.78   100.0    2.81           2012-01-02
 HDFCGOLD      Gold                                 Pass      40.62   100.0    1.45           2012-01-02
-GOLD1         Gold                                 Pass      23.21   100.0    2.92           2012-01-02
-SILVER        Silver                               Pass      19.44   100.0    1.96           2022-02-03
-GOLDETF       Gold                                 Pass       18.1   100.0    2.29           2023-02-24
-GOLDADD       Gold                                 Pass       8.67   100.0     1.7           2023-05-05
-SILVERAXIS    Silver                               Pass       7.76   100.0    2.57           2022-09-27
-TATSILV       Silver                              Watch      78.08   100.0     7.0           2024-01-17
-GOLDIETF      Gold                                Watch      69.67   100.0     3.9           2012-01-02
-SILVERIETF    Silver                              Watch      65.57   100.0    3.19           2022-01-31
-TATAGOLD      Gold                                Watch      62.91   100.0    3.84           2024-01-17
-HDFCSILVER    Silver                              Watch      56.39   100.0    4.72           2022-09-07
-GOLDCASE      Gold                                Watch      22.58   100.0     3.7           2024-03-01
-SBISILVER     Silver                              Watch      19.55   100.0    5.44           2024-07-08
-SILVERCASE    Silver                              Watch      16.21   100.0    5.27           2025-03-26
-GOLDAXIS      Gold                                Watch      14.78   100.0    3.38           2012-01-02
-SILVER1       Silver                              Watch      13.63   100.0    3.26           2022-12-14
-SILVERBETA    Silver                              Watch       11.4   100.0    3.54           2023-04-20
-SILVERADD     Silver                              Watch       6.94   100.0    3.63           2022-08-25
-GOLDBETA      Gold                                Watch       6.87   100.0    5.35           2012-01-02
-SILVERAG      Silver                              Watch       5.46   100.0    9.32           2023-06-15
-GROWWSLVR     Silver                              Watch       3.38   100.0     4.4           2025-05-23
-BSLGOLDETF    Gold                                Watch       3.23   100.0    5.83           2012-01-02
-GROWWGOLD     Gold                                Watch       2.62   100.0     3.3           2024-10-24
-QGOLDHALF     Gold                                Watch       1.76   100.0    2.58           2012-01-02
-ESILVER       Silver                              Watch       1.21   100.0    4.05           2023-11-24
-EGOLD         Gold                                Watch        1.0   100.0    6.17           2023-11-10
+GOLD1         Gold                                 Pass      23.45   100.0    1.69           2012-01-02
+GOLDCASE      Gold                                 Pass      22.51   100.0    1.24           2024-03-01
+SILVER        Silver                               Pass      19.44   100.0    1.19           2022-02-03
+GOLDETF       Gold                                 Pass       18.1   100.0    1.79           2023-02-24
+SILVERCASE    Silver                               Pass      15.98   100.0     2.7           2025-03-26
+GOLDAXIS      Gold                                 Pass      14.37   100.0    2.92           2012-01-02
+SILVERBETA    Silver                               Pass      11.38   100.0    2.81           2023-04-20
+SILVERAXIS    Silver                               Pass       7.76   100.0    2.34           2022-09-27
+GOLDBETA      Gold                                 Pass       6.87   100.0    1.68           2012-01-02
+SILVERADD     Silver                               Pass       6.85   100.0    1.85           2022-08-25
+TATSILV       Silver                              Watch      78.01   100.0    1.17           2024-01-17
+TATAGOLD      Gold                                Watch      62.91   100.0    3.06           2024-01-17
+HDFCSILVER    Silver                              Watch      56.04   100.0    4.09           2022-09-07
+SBISILVER     Silver                              Watch      19.55   100.0    3.04           2024-07-08
+SILVER1       Silver                              Watch      13.63   100.0    5.22           2022-12-14
+GOLDADD       Gold                                Watch       8.67   100.0    3.77           2023-05-05
+SILVERAG      Silver                              Watch       5.43   100.0    3.98           2023-06-15
+GROWWSLVR     Silver                              Watch       3.37   100.0    2.49           2025-05-23
+BSLGOLDETF    Gold                                Watch       3.23   100.0    3.66           2012-01-02
+GROWWGOLD     Gold                                Watch        2.6   100.0    1.22           2024-10-24
+QGOLDHALF     Gold                                Watch       1.72   100.0    2.08           2012-01-02
+ESILVER       Silver                              Watch       1.21   100.0    4.69           2023-11-24
+EGOLD         Gold                                Watch        1.0   100.0    8.53           2023-11-10
 
 == INTERNATIONAL ==
 Symbol                                Underlying   Tier   MedTV cr   Days%     TE%   TD 1y%       Since
 -------------------------------------------------------------------------------------------------------
 MON100*       Nasdaq 100 (US)                      Pass       20.3   100.0                   2012-01-02
 MAFANG*       NYSE FANG+ (US)                      Pass      13.15   100.0                   2021-05-14
-HNGSNGBEES    Hang Seng (Hong Kong)               Watch       3.37   100.0                   2012-01-02
+HNGSNGBEES    Hang Seng (Hong Kong)               Watch       3.35   100.0                   2012-01-02
 MASPTOP50     S&P 500 Top 50 (US)                 Watch       3.28   100.0                   2021-09-24
-MONQ50        Nasdaq Q-50 (US)                    Watch       2.64   100.0                   2021-12-29
+MONQ50        Nasdaq Q-50 (US)                    Watch       2.71   100.0                   2021-12-29
 MAHKTECH      Hang Seng Tech (Hong Kong)          Watch       1.14   100.0                   2021-12-10
 
 == DEBT / LIQUID ==
 Symbol                                Underlying   Tier   MedTV cr   Days%     TE%   TD 1y%       Since
 -------------------------------------------------------------------------------------------------------
-LIQUIDBEES*   Overnight / liquid                   Pass     348.62   100.0                   2012-01-02
-LIQUIDCASE    Overnight / liquid                   Pass     219.58   100.0                   2024-01-24
+LIQUIDBEES*   Overnight / liquid                   Pass     351.64   100.0                   2012-01-02
+LIQUIDCASE    Overnight / liquid                   Pass     221.17   100.0                   2024-01-24
 LIQUID1       Overnight / liquid                   Pass      88.11   100.0                   2023-02-01
 LIQUIDADD     Overnight / liquid                   Pass      53.26   100.0                   2024-04-03
-LIQUIDPLUS    Overnight / liquid                   Pass      39.84   100.0                   2024-11-13
+LIQUIDPLUS    Overnight / liquid                   Pass      40.31   100.0                   2024-11-13
 LIQUIDIETF    Overnight / liquid                   Pass      39.79   100.0                   2018-09-26
-LIQUIDBETF    Overnight / liquid                   Pass      28.23   100.0                   2024-06-03
+LIQUIDBETF    Overnight / liquid                   Pass      28.48   100.0                   2024-06-03
 CASHIETF      Overnight / liquid                   Pass      19.55   100.0                   2025-03-19
 LIQUID        Overnight / liquid                   Pass      16.37   100.0                   2023-07-31
-LIQUIDETF     Overnight / liquid                   Pass       12.6   100.0                   2018-03-20
+LIQUIDETF     Overnight / liquid                   Pass      12.61   100.0                   2018-03-20
 SBILIQETF     Overnight / liquid                   Pass      10.64   100.0                   2025-08-13
-LIQGRWBEES    Overnight / liquid                   Pass       6.96   100.0                   2025-07-25
-LTGILTBEES    Nifty 8-13 yr G-Sec                 Watch       3.27   100.0    0.94     0.02  2016-07-14
-GROWWLIQID    Overnight / liquid                  Watch       3.09   100.0                   2024-09-26
-HDFCLIQUID    Overnight / liquid                  Watch       2.75   100.0                   2023-08-31
-ELIQUID       Overnight / liquid                  Watch       2.69   100.0                   2025-10-10
+LIQGRWBEES    Overnight / liquid                   Pass        7.1   100.0                   2025-07-25
+LTGILTBEES    Nifty 8-13 yr G-Sec                 Watch       3.31   100.0    1.01     0.25  2016-07-14
+GROWWLIQID    Overnight / liquid                  Watch       3.15   100.0                   2024-09-26
+HDFCLIQUID    Overnight / liquid                  Watch       2.79   100.0                   2023-08-31
+ELIQUID       Overnight / liquid                  Watch        2.7   100.0                   2025-10-10
 AONELIQUID    Overnight / liquid                  Watch       2.26   100.0                   2025-03-28
-EBBETF0430    Debt (index not in NSE data)        Watch       1.62   100.0                   2020-01-02
+EBBETF0430    Debt (index not in NSE data)        Watch       1.58   100.0                   2020-01-02
 GILT5YBEES    Debt (index not in NSE data)        Watch       1.43   100.0                   2021-04-08
 
 WHAT IS NOT IN THIS SCREEN
